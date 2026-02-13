@@ -3,6 +3,9 @@ class FanExecutor{
 	boolean ref = Fan.onOrOff();
 	System.out.println("the Fan is connected:" + ref);
 	
+	Fan.increaseSpeed();  
+
+        Fan.decreaseSpeed();
 	}
 
 
