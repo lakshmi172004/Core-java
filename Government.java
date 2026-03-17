@@ -1,13 +1,18 @@
-class Government{
+class Coffee{
 
-	String governmentName;
-	int governmentId;
+	int coffeeId;
+	String coffeeName;
+	int price;
 
-	Policy policy;
+	public Coffee(int coffeeId,String coffeeName,int price){
+		this.coffeeId=coffeeId;
+		this.coffeeName=coffeeName;
+		this.price=price;
+	}
 
-	public void getGovernmentDetails(){
-		this.policy.getPolicyDetails();
-		System.out.println("Government Name : " + governmentName);
-		System.out.println("Government Id : " + governmentId);
+	public void getCoffeeDetails(){
+		System.out.println("Coffee Id : "+coffeeId);
+		System.out.println("Coffee Name : "+coffeeName);
+		System.out.println("Price : "+price);
 	}
 }

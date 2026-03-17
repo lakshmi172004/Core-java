@@ -1,13 +1,22 @@
 class Rythms{
 
-	String musicName;
-	int musicId;
+	String studioName;
+	int studioId;
+	String[] genres;
 
-	MusicInstrument musicInstrument;
+	MusicInstrument instrument;
+
+	public Rythms(String studioName,int studioId,String[] genres,MusicInstrument instrument){
+		this.studioName=studioName;
+		this.studioId=studioId;
+		this.genres=genres;
+		this.instrument=instrument;
+	}
 
 	public void getRythmsDetails(){
-		this.musicInstrument.getMusicInstrumentDetails();
-		System.out.println("Music Name : " + musicName);
-		System.out.println("Music Id : " + musicId);
+		this.instrument.getInstrumentDetails();
+		System.out.println("Studio Name : "+studioName);
+		System.out.println("Studio Id : "+studioId);
+		System.out.println("Genres : "+genres);
 	}
 }

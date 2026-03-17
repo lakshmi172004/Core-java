@@ -1,106 +1,87 @@
-class NewsPaperExecutor{
+class LinkedInExecutor{
 
 	public static void main(String[] args){
 
-		NewsPaper n1=new NewsPaper(); Article a1=new Article();
-		n1.paperId=1; n1.paperName="Times of India";
-		a1.articleId=101; a1.title="Politics News"; a1.author="Reporter1";
-		n1.article=a1; n1.getNewsPaperDetails();
+		String services[]={"Jobs","Networking","Learning"};
 
-		NewsPaper n2=new NewsPaper(); Article a2=new Article();
-		n2.paperId=2; n2.paperName="The Hindu";
-		a2.articleId=102; a2.title="Economy Update"; a2.author="Reporter2";
-		n2.article=a2; n2.getNewsPaperDetails();
+		Profile p1=new Profile(1,"Ravi","Developer");
+		LinkedIn l1=new LinkedIn("LinkedIn",1,services,p1);
+		l1.getLinkedInDetails();
 
-		NewsPaper n3=new NewsPaper(); Article a3=new Article();
-		n3.paperId=3; n3.paperName="Deccan Herald";
-		a3.articleId=103; a3.title="Sports News"; a3.author="Reporter3";
-		n3.article=a3; n3.getNewsPaperDetails();
+		Profile p2=new Profile(2,"Arjun","Tester");
+		LinkedIn l2=new LinkedIn("LinkedIn",2,services,p2);
+		l2.getLinkedInDetails();
 
-		NewsPaper n4=new NewsPaper(); Article a4=new Article();
-		n4.paperId=4; n4.paperName="Indian Express";
-		a4.articleId=104; a4.title="Tech Update"; a4.author="Reporter4";
-		n4.article=a4; n4.getNewsPaperDetails();
+		Profile p3=new Profile(3,"Kiran","Manager");
+		LinkedIn l3=new LinkedIn("LinkedIn",3,services,p3);
+		l3.getLinkedInDetails();
 
-		NewsPaper n5=new NewsPaper(); Article a5=new Article();
-		n5.paperId=5; n5.paperName="Economic Times";
-		a5.articleId=105; a5.title="Business News"; a5.author="Reporter5";
-		n5.article=a5; n5.getNewsPaperDetails();
+		Profile p4=new Profile(4,"Megha","Designer");
+		LinkedIn l4=new LinkedIn("LinkedIn",4,services,p4);
+		l4.getLinkedInDetails();
 
-		NewsPaper n6=new NewsPaper(); Article a6=new Article();
-		n6.paperId=6; n6.paperName="Vijaya Karnataka";
-		a6.articleId=106; a6.title="Local News"; a6.author="Reporter6";
-		n6.article=a6; n6.getNewsPaperDetails();
+		Profile p5=new Profile(5,"Rahul","Analyst");
+		LinkedIn l5=new LinkedIn("LinkedIn",5,services,p5);
+		l5.getLinkedInDetails();
 
-		NewsPaper n7=new NewsPaper(); Article a7=new Article();
-		n7.paperId=7; n7.paperName="Prajavani";
-		a7.articleId=107; a7.title="City News"; a7.author="Reporter7";
-		n7.article=a7; n7.getNewsPaperDetails();
+		Profile p6=new Profile(6,"Sneha","HR");
+		LinkedIn l6=new LinkedIn("LinkedIn",6,services,p6);
+		l6.getLinkedInDetails();
 
-		NewsPaper n8=new NewsPaper(); Article a8=new Article();
-		n8.paperId=8; n8.paperName="Udayavani";
-		a8.articleId=108; a8.title="Market News"; a8.author="Reporter8";
-		n8.article=a8; n8.getNewsPaperDetails();
+		Profile p7=new Profile(7,"Anil","Engineer");
+		LinkedIn l7=new LinkedIn("LinkedIn",7,services,p7);
+		l7.getLinkedInDetails();
 
-		NewsPaper n9=new NewsPaper(); Article a9=new Article();
-		n9.paperId=9; n9.paperName="Kannada Prabha";
-		a9.articleId=109; a9.title="Cinema News"; a9.author="Reporter9";
-		n9.article=a9; n9.getNewsPaperDetails();
+		Profile p8=new Profile(8,"Divya","Architect");
+		LinkedIn l8=new LinkedIn("LinkedIn",8,services,p8);
+		l8.getLinkedInDetails();
 
-		NewsPaper n10=new NewsPaper(); Article a10=new Article();
-		n10.paperId=10; n10.paperName="The Telegraph";
-		a10.articleId=110; a10.title="World News"; a10.author="Reporter10";
-		n10.article=a10; n10.getNewsPaperDetails();
+		Profile p9=new Profile(9,"Rohit","Consultant");
+		LinkedIn l9=new LinkedIn("LinkedIn",9,services,p9);
+		l9.getLinkedInDetails();
 
-		NewsPaper n11=new NewsPaper(); Article a11=new Article();
-		n11.paperId=11; n11.paperName="Paper11";
-		a11.articleId=111; a11.title="Article11"; a11.author="Author11";
-		n11.article=a11; n11.getNewsPaperDetails();
+		Profile p10=new Profile(10,"Nisha","Trainer");
+		LinkedIn l10=new LinkedIn("LinkedIn",10,services,p10);
+		l10.getLinkedInDetails();
 
-		NewsPaper n12=new NewsPaper(); Article a12=new Article();
-		n12.paperId=12; n12.paperName="Paper12";
-		a12.articleId=112; a12.title="Article12"; a12.author="Author12";
-		n12.article=a12; n12.getNewsPaperDetails();
+		Profile p11=new Profile(11,"User11","Developer");
+		LinkedIn l11=new LinkedIn("LinkedIn",11,services,p11);
+		l11.getLinkedInDetails();
 
-		NewsPaper n13=new NewsPaper(); Article a13=new Article();
-		n13.paperId=13; n13.paperName="Paper13";
-		a13.articleId=113; a13.title="Article13"; a13.author="Author13";
-		n13.article=a13; n13.getNewsPaperDetails();
+		Profile p12=new Profile(12,"User12","Developer");
+		LinkedIn l12=new LinkedIn("LinkedIn",12,services,p12);
+		l12.getLinkedInDetails();
 
-		NewsPaper n14=new NewsPaper(); Article a14=new Article();
-		n14.paperId=14; n14.paperName="Paper14";
-		a14.articleId=114; a14.title="Article14"; a14.author="Author14";
-		n14.article=a14; n14.getNewsPaperDetails();
+		Profile p13=new Profile(13,"User13","Developer");
+		LinkedIn l13=new LinkedIn("LinkedIn",13,services,p13);
+		l13.getLinkedInDetails();
 
-		NewsPaper n15=new NewsPaper(); Article a15=new Article();
-		n15.paperId=15; n15.paperName="Paper15";
-		a15.articleId=115; a15.title="Article15"; a15.author="Author15";
-		n15.article=a15; n15.getNewsPaperDetails();
+		Profile p14=new Profile(14,"User14","Developer");
+		LinkedIn l14=new LinkedIn("LinkedIn",14,services,p14);
+		l14.getLinkedInDetails();
 
-		NewsPaper n16=new NewsPaper(); Article a16=new Article();
-		n16.paperId=16; n16.paperName="Paper16";
-		a16.articleId=116; a16.title="Article16"; a16.author="Author16";
-		n16.article=a16; n16.getNewsPaperDetails();
+		Profile p15=new Profile(15,"User15","Developer");
+		LinkedIn l15=new LinkedIn("LinkedIn",15,services,p15);
+		l15.getLinkedInDetails();
 
-		NewsPaper n17=new NewsPaper(); Article a17=new Article();
-		n17.paperId=17; n17.paperName="Paper17";
-		a17.articleId=117; a17.title="Article17"; a17.author="Author17";
-		n17.article=a17; n17.getNewsPaperDetails();
+		Profile p16=new Profile(16,"User16","Developer");
+		LinkedIn l16=new LinkedIn("LinkedIn",16,services,p16);
+		l16.getLinkedInDetails();
 
-		NewsPaper n18=new NewsPaper(); Article a18=new Article();
-		n18.paperId=18; n18.paperName="Paper18";
-		a18.articleId=118; a18.title="Article18"; a18.author="Author18";
-		n18.article=a18; n18.getNewsPaperDetails();
+		Profile p17=new Profile(17,"User17","Developer");
+		LinkedIn l17=new LinkedIn("LinkedIn",17,services,p17);
+		l17.getLinkedInDetails();
 
-		NewsPaper n19=new NewsPaper(); Article a19=new Article();
-		n19.paperId=19; n19.paperName="Paper19";
-		a19.articleId=119; a19.title="Article19"; a19.author="Author19";
-		n19.article=a19; n19.getNewsPaperDetails();
+		Profile p18=new Profile(18,"User18","Developer");
+		LinkedIn l18=new LinkedIn("LinkedIn",18,services,p18);
+		l18.getLinkedInDetails();
 
-		NewsPaper n20=new NewsPaper(); Article a20=new Article();
-		n20.paperId=20; n20.paperName="Paper20";
-		a20.articleId=120; a20.title="Article20"; a20.author="Author20";
-		n20.article=a20; n20.getNewsPaperDetails();
+		Profile p19=new Profile(19,"User19","Developer");
+		LinkedIn l19=new LinkedIn("LinkedIn",19,services,p19);
+		l19.getLinkedInDetails();
 
+		Profile p20=new Profile(20,"User20","Developer");
+		LinkedIn l20=new LinkedIn("LinkedIn",20,services,p20);
+		l20.getLinkedInDetails();
 	}
 }

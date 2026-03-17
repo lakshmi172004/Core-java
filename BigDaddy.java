@@ -1,13 +1,22 @@
 class BigDaddy{
 
-	String name;
+	String casinoName;
 	int casinoId;
+	String[] games;
 
-	Cassino cassino;
+	Casino casino;
+
+	public BigDaddy(String casinoName,int casinoId,String[] games,Casino casino){
+		this.casinoName=casinoName;
+		this.casinoId=casinoId;
+		this.games=games;
+		this.casino=casino;
+	}
 
 	public void getBigDaddyDetails(){
-		this.cassino.getCassinoDetails();
-		System.out.println("Casino Name : " + name);
-		System.out.println("Casino Id : " + casinoId);
+		this.casino.getCasinoDetails();
+		System.out.println("Casino Name : "+casinoName);
+		System.out.println("Casino Id : "+casinoId);
+		System.out.println("Games : "+games);
 	}
 }

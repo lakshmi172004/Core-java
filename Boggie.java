@@ -1,14 +1,18 @@
-class Boggie{
+class Boggiy{
 
-	int boggieId;
-	String boggieType;
+	int boggiyId;
+	String type;
 	int seats;
-	String color;
 
-	public void getBoggieDetails(){
-		System.out.println("Boggie Id : " + boggieId);
-		System.out.println("Boggie Type : " + boggieType);
-		System.out.println("Seats : " + seats);
-		System.out.println("Color : " + color);
+	public Boggiy(int boggiyId,String type,int seats){
+		this.boggiyId=boggiyId;
+		this.type=type;
+		this.seats=seats;
+	}
+
+	public void getBoggiyDetails(){
+		System.out.println("Boggiy Id : "+boggiyId);
+		System.out.println("Type : "+type);
+		System.out.println("Seats : "+seats);
 	}
 }

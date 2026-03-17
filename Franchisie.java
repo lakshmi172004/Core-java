@@ -1,12 +1,18 @@
-class Franchisie{
+class Franchise{
 
-	int franchisieId;
+	int franchiseId;
 	String owner;
-	String country;
+	int budget;
 
-	public void getFranchisieDetails(){
-		System.out.println("Franchisie Id : " + franchisieId);
-		System.out.println("Owner : " + owner);
-		System.out.println("Country : " + country);
+	public Franchise(int franchiseId,String owner,int budget){
+		this.franchiseId=franchiseId;
+		this.owner=owner;
+		this.budget=budget;
+	}
+
+	public void getFranchiseDetails(){
+		System.out.println("Franchise Id : "+franchiseId);
+		System.out.println("Owner : "+owner);
+		System.out.println("Budget : "+budget);
 	}
 }

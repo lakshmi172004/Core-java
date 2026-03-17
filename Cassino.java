@@ -1,12 +1,18 @@
-class Cassino{
+class Casino{
 
-	int cassinoId;
+	int casinoId;
 	String location;
-	String type;
+	int tables;
 
-	public void getCassinoDetails(){
-		System.out.println("Cassino Id : " + cassinoId);
-		System.out.println("Location : " + location);
-		System.out.println("Type : " + type);
+	public Casino(int casinoId,String location,int tables){
+		this.casinoId=casinoId;
+		this.location=location;
+		this.tables=tables;
+	}
+
+	public void getCasinoDetails(){
+		System.out.println("Casino Id : "+casinoId);
+		System.out.println("Location : "+location);
+		System.out.println("Tables : "+tables);
 	}
 }
